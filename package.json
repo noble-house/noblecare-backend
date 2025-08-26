@@ -1,0 +1,37 @@
+{
+  "name": "noblecare-backend",
+  "version": "1.0.0",
+  "description": "Noble Care Backend API - Healthcare Professional Onboarding Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "create-admin": "node createAdmin.js",
+    "reset-admin": "node resetAdminPassword.js",
+    "test-email": "node testSendGrid.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "healthcare",
+    "onboarding",
+    "api",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "Noble Care",
+  "license": "ISC",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.5",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
