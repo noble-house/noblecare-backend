@@ -1,0 +1,42 @@
+{
+  "name": "noblecare-backend",
+  "description": "Noble Care Backend API - Healthcare Professional Onboarding Platform",
+  "repository": "https://github.com/yourusername/noblecare-backend",
+  "logo": "https://node-js-sample.herokuapp.com/node.png",
+  "keywords": ["node", "express", "mongodb", "healthcare", "api"],
+  "env": {
+    "NODE_ENV": {
+      "description": "Environment",
+      "value": "production"
+    },
+    "JWT_SECRET": {
+      "description": "JWT Secret Key",
+      "generator": "secret"
+    },
+    "MONGODB_URI": {
+      "description": "MongoDB Connection String"
+    },
+    "SENDGRID_API_KEY": {
+      "description": "SendGrid API Key"
+    },
+    "FROM_EMAIL": {
+      "description": "Verified Sender Email"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "addons": [
+    {
+      "plan": "mongolab:sandbox"
+    }
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}
