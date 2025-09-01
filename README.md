@@ -19,7 +19,7 @@ A comprehensive healthcare professional onboarding platform built with Node.js, 
 - **Database**: MongoDB with Mongoose ODM
 - **Authentication**: JWT (JSON Web Tokens)
 - **Email Service**: SendGrid
-- **File Upload**: Multer
+- **File Upload**: Cloudinary with Multer
 - **Security**: bcryptjs for password hashing
 
 ## 📋 Prerequisites
@@ -79,7 +79,13 @@ A comprehensive healthcare professional onboarding platform built with Node.js, 
 ### Profile Management
 - `GET /api/profile` - Get user profile
 - `PUT /api/profile` - Update user profile
-- `POST /api/profile/upload` - Upload profile image
+
+### File Upload (Cloudinary)
+- `POST /api/upload/single` - Upload single file
+- `POST /api/upload/multiple` - Upload multiple files
+- `DELETE /api/upload/:cloudinaryId` - Delete file
+- `GET /api/upload/files` - Get user's uploaded files
+- `GET /api/upload/url/:cloudinaryId` - Get file URL
 
 ### Requirements
 - `GET /api/requirements` - Get requirements matrix

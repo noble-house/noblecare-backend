@@ -20,6 +20,9 @@ MONGODB_URI=your_mongodb_atlas_connection_string
 JWT_SECRET=your_very_strong_jwt_secret_key
 SENDGRID_API_KEY=your_sendgrid_api_key
 FROM_EMAIL=your_verified_sender_email@domain.com
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
 ```
 
 ## 🌐 Cloud Platform Options
@@ -42,6 +45,9 @@ FROM_EMAIL=your_verified_sender_email@domain.com
 - `JWT_SECRET`: Strong secret key
 - `SENDGRID_API_KEY`: Your SendGrid API key
 - `FROM_EMAIL`: Verified sender email
+- `CLOUDINARY_CLOUD_NAME`: Your Cloudinary cloud name
+- `CLOUDINARY_API_KEY`: Your Cloudinary API key
+- `CLOUDINARY_API_SECRET`: Your Cloudinary API secret
 
 ### 2. Render
 
@@ -109,6 +115,16 @@ FROM_EMAIL=your_verified_sender_email@domain.com
 3. Verify your sender email
 4. Generate API key
 5. Add to environment variables
+
+## ☁️ Cloudinary Setup
+
+1. Go to [Cloudinary](https://cloudinary.com)
+2. Create free account
+3. Get your credentials from Dashboard:
+   - Cloud Name
+   - API Key
+   - API Secret
+4. Add to environment variables
 
 ## 🔒 Security Checklist
 

@@ -32,6 +32,7 @@ const reminderRoutes = require('./routes/reminders');
 const adminActivityRoutes = require('./routes/adminActivity');
 const adminUsersRoutes = require('./routes/adminUsers');
 const contactFormRoutes = require('./routes/contactForm');
+const uploadRoutes = require('./routes/upload');
 
 // Use routes
 app.use('/api/auth', authRoutes);
@@ -42,6 +43,7 @@ app.use('/api/reminders', reminderRoutes);
 app.use('/api/admin-activity', adminActivityRoutes);
 app.use('/api/admin-users', adminUsersRoutes);
 app.use('/api/contact-form', contactFormRoutes);
+app.use('/api/upload', uploadRoutes);
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
